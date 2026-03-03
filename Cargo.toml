@@ -1,0 +1,7 @@
+[package]
+name = "ml_scratch"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ml_scratch_macro = { path = "./ml_scratch_macro" }
